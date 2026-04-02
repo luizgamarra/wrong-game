@@ -28,4 +28,6 @@ This release establishes:
 
 ## DOI Note
 
-The DOI will be added after Zenodo archives this release.
+- DOI: `10.5281/zenodo.19380703`
+- DOI URL: `https://doi.org/10.5281/zenodo.19380703`
+- Zenodo record: `https://zenodo.org/records/19380703`

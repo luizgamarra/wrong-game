@@ -15,7 +15,8 @@ The package is organized around four aligned layers:
 
 - stage: canonical formal core consolidated for public release
 - release target: `v1.0.0`
-- DOI status: to be minted through Zenodo archival release
+- DOI: `10.5281/zenodo.19380703`
+- DOI URL: `https://doi.org/10.5281/zenodo.19380703`
 
 ## Repository Contents
 
@@ -41,7 +42,12 @@ The split is documented in:
 
 ## Citation
 
-Citation metadata is provided in `CITATION.cff`. After Zenodo archives the first public release, the DOI will be added to the repository metadata and release materials.
+Citation metadata is provided in `CITATION.cff`.
+
+Canonical archival record:
+
+- Zenodo record: `https://zenodo.org/records/19380703`
+- DOI: `https://doi.org/10.5281/zenodo.19380703`
 
 ## Provenance
 

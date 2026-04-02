@@ -8,6 +8,9 @@ authors:
   - given-names: "LUIZ FELIPE"
     family-names: "GAMARRA"
     affiliation: "Pontificia Universidade Catolica do Parana (PUCPR)"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.19380703"
 abstract: >
   Canonical English release of Work 01, presenting a minimal formal model
   of wrong games with formalization, proofs, simulations, and reproducible
@@ -23,4 +26,4 @@ keywords:
   - dynamic decision
 license: "MIT"
 repository-code: "https://github.com/luizgamarra/wrong-game"
-url: "https://github.com/luizgamarra/wrong-game"
+url: "https://doi.org/10.5281/zenodo.19380703"
