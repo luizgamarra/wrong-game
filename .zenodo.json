@@ -1,0 +1,23 @@
+{
+  "title": "Work 01 - Wrong Game",
+  "version": "v1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "GAMARRA, LUIZ FELIPE",
+      "affiliation": "Pontificia Universidade Catolica do Parana (PUCPR)"
+    }
+  ],
+  "description": "Canonical English release of Work 01, presenting a minimal formal model of wrong games with formalization, proofs, simulations, and reproducible computational outputs. Code is released under MIT; textual and manuscript materials are released under CC BY 4.0 as documented in the repository.",
+  "keywords": [
+    "wrong game",
+    "optionality",
+    "lock-in",
+    "structural value",
+    "local optimality",
+    "dynamic decision"
+  ],
+  "license": "mit"
+}
